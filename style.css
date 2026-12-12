@@ -1,9 +1,9 @@
 body {
-	background-color: #e8e8e8;
+	background-color: #ccff8c;
 }
 
 header {
-	background-color: #33ccff;
+	background-color: #ff6666;
 }
 
 footer {
@@ -26,7 +26,7 @@ button {
 a {
 	color: black;
 	font-family: Comic Sans MS;
-	text-shadow: 2px 2px 3px red;
+	text-shadow: 2px 2px 3px darkgreen;
 }
 
 marquee {
@@ -36,8 +36,8 @@ marquee {
 }
 
 h1 {
-   color: blue;
-   background-color: dodgerblue;
+   color: lightblue;
+   background-color: darkblue;
    font-family: Audiowide;
    text-align: center;
    text-shadow: 2px 2px 3px mediumseagreen;
@@ -51,7 +51,7 @@ h2 {
 }
 
 div {
-	background-color: #b8b8b8;
+	background-color: #89f459;
 	margin: 25px;
 	padding: 25px;
 }
@@ -69,7 +69,7 @@ ul {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background-color: #0b07fc;
+  background-color: #ff0000;
 }
 
 ul li {
@@ -85,7 +85,7 @@ ul li a {
 }	
 	
 ul li a:hover {
-  background-color: #07f8fc;
+  background-color: lime;
 }
 
 ul.topnav {

@@ -8,9 +8,9 @@ zachgames
 
 Channels That Need To Be Added:
 
-BOMTIX: Up Next
-Mighty
+Mighty: Up Next
 JKJR
+
 + Channels that dont upload
 
 Channels Added:
@@ -19,3 +19,4 @@ LukeTube Official
 Makerplays
 RealCatDogBoi22
 MyLateVideos
+BOMTIX

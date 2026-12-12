@@ -41,6 +41,7 @@ h1 {
    font-family: Audiowide;
    text-align: center;
    text-shadow: 2px 2px 3px mediumseagreen;
+   margin: 0px;
 }
 
 h2 {
@@ -48,6 +49,21 @@ h2 {
    font-family: 'Courier New', monospace;
    text-align: center;
    text-shadow: 2px 2px 3px mediumseagreen;
+}
+
+div {
+	background-color: #ff66ff;
+	margin: 25px;
+	padding: 25px;
+	max-width: 720px;
+}
+
+div3 {
+	border: solid 4px darkgrey;
+	background-color: dodgerblue;
+	color: black;
+	margin: 25px;
+	padding: 25px;
 }
 
 .v {
@@ -59,4 +75,50 @@ h2 {
 	outline: 4px dotted yellow;
 	float: left;
 }
+
+.b {
+	background-color: black;
+	margin: 0px;
+	padding: 20px;
+	max-width: 1920px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #ffff80 ;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}	
 	
+ul li a:hover {
+  background-color: white;
+}
+
+ul.topnav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #ff66ff;
+}
+
+ul.topnav li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
