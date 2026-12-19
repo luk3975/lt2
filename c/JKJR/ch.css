@@ -36,11 +36,12 @@ marquee {
 }
 
 h1 {
-   color: blue;
-   background-color: dodgerblue;
+   color: dodgerblue;
+   background-color: darkblue;
    font-family: Audiowide;
    text-align: center;
-   text-shadow: 2px 2px 3px mediumseagreen;
+   text-shadow: 2px 2px 3px green;
+   margin: 0px;
 }
 
 h2 {
@@ -48,6 +49,21 @@ h2 {
    font-family: 'Courier New', monospace;
    text-align: center;
    text-shadow: 2px 2px 3px blue;
+}
+
+div {
+	background-color: #7AFF7F;
+	margin: 25px;
+	padding: 25px;
+	max-width: 720px;
+}
+
+div3 {
+	border: solid 4px darkgrey;
+	background-color: dodgerblue;
+	color: black;
+	margin: 25px;
+	padding: 25px;
 }
 
 .v {
@@ -59,4 +75,50 @@ h2 {
 	outline: 4px dotted black;
 	float: left;
 }
+
+.b {
+	background-color: blue;
+	margin: 0px;
+	padding: 20px;
+	max-width: 1920px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #00cec8;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}	
 	
+ul li a:hover {
+  background-color: #07f8fc;
+}
+
+ul.topnav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #7AFF7F;
+}
+
+ul.topnav li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
